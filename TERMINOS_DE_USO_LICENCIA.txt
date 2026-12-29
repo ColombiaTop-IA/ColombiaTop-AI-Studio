@@ -1,0 +1,58 @@
+TERMINOS DE USO, LICENCIA Y RESTRICCIONES — COLOMBIA TOP AI STUDIO
+Copyright (c) 2026 Colombia Top. Todos los derechos reservados.
+
+1. PROPIEDAD INTELECTUAL
+   Este software (suite comercial Colombia Top AI Studio para Autodesk Civil 3D 2027,
+   incluyendo sus binarios compilados y ofuscados, interfaz grafica integrada, biblioteca
+   tecnica cifrada skills.pak, motores de automatizacion de ingenieria, instaladores,
+   guias y documentacion) es obra original protegida por la normativa colombiana de
+   derechos de autor y tratados internacionales.
+   Este software NO se distribuye bajo licencia MIT ni codigo abierto. Los componentes
+   y librerias de terceros incluidos o utilizados se detallan en THIRD_PARTY_NOTICES.txt.
+
+2. LICENCIA DE USO Y ACEPTACION
+   Se concede una licencia limitada, personal o comercial segun el plan contratado,
+   no exclusiva, intransferible y vinculada al identificador de equipo (HWID) activada
+   mediante llave firmada digitalmente (C3DL1...) emitida por Colombia Top. La licencia
+   incluye soporte offline en campo hasta por 14 dias consecutivos segun la vigencia
+   del plan adquirido.
+   Al descargar, instalar, solicitar una llave, ejecutar C3DLICENSE, activar o utilizar
+   el software, el usuario declara haber leido y aceptado expresamente estos Terminos
+   y el archivo DESCARGO_DE_RESPONSABILIDAD.txt.
+
+3. MODELO BYOK (CLAVE PROPIA DE INTELIGENCIA ARTIFICIAL)
+   Colombia Top AI Studio permite conectarse a proveedores externos de inteligencia
+   artificial configurados directamente por el usuario (o a modelos locales ejecutados
+   en su propio equipo). El usuario es el unico responsable de gestionar, resguardar,
+   cumplir los terminos y asumir cualquier costo derivado de sus propias claves API o
+   cuentas de terceros.
+
+4. RESTRICCIONES
+   Queda estrictamente prohibida la ingenieria inversa, descompilacion, desensamblado,
+   modificacion, extraccion o descifrado de skills.pak, elusion o alteracion del
+   mecanismo de licenciamiento (HWID / firma digital), copia no autorizada, alquiler,
+   sublicenciamiento, redistribucion comercial o reventa sin autorizacion previa y por
+   escrito de Colombia Top.
+
+5. DESCARGO DE RESPONSABILIDAD TECNICA («TAL CUAL»)
+   - Herramienta de apoyo: agiliza tareas de dibujo, calculo y documentacion, pero NO
+     sustituye el criterio profesional del topografo o ingeniero ni el control de calidad
+     antes de entregar planos o ejecutar obra.
+   - Verificacion obligatoria: el usuario debe contrastar y aprobar puntos de control,
+     sistema de coordenadas MAGNA-SIRGAS Origen Nacional CTM12 (EPSG:9377), alturas
+     (elipsoidal h vs. ortometrica H = h - N), ejes, rasantes, perfiles, secciones,
+     volumenes, redes hidraulicas/sanitarias bajo norma RAS y demas normativa vigente.
+   - Independencia de terceros: Colombia Top es una iniciativa independiente y NO esta
+     afiliada, patrocinada ni respaldada por Autodesk, Inc. (AutoCAD / Civil 3D) ni por
+     los proveedores de inteligencia artificial mencionados.
+   - Limite de responsabilidad: en la maxima medida permitida por la ley, Colombia Top
+     no responde por danos en obra, perdidas de datos, decisiones de diseno ni errores
+     derivados de datos incompletos, mala configuracion o falta de verificacion.
+
+6. PRIVACIDAD DEL HWID Y CORREO
+   El codigo HWID y el correo electronico suministrados se utilizan unicamente para
+   emitir, vincular, validar y dar soporte a la licencia solicitada. Nunca se comparten
+   ni se venden a terceros.
+
+Soporte oficial y licencias: https://wa.me/573023853642
+Canal oficial de YouTube:    https://www.youtube.com/@ColombiaTopIA

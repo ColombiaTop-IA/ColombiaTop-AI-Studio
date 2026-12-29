@@ -1,0 +1,60 @@
+AVISOS DE COMPONENTES DE TERCEROS Y MARCAS REGISTRADAS
+Colombia Top AI Studio — Copyright (c) 2026 Colombia Top. Todos los derechos reservados.
+
+Este aviso acompana a TERMINOS_DE_USO_LICENCIA.txt. La suite comercial Colombia Top AI
+Studio (interfaz grafica integrada, biblioteca tecnica cifrada skills.pak, motores de
+ingenieria para Colombia, instaladores y sistema de licenciamiento) es software
+propietario de Colombia Top y NO se distribuye bajo licencia MIT ni codigo abierto.
+
+A continuacion se reconocen los componentes de terceros incluidos o referenciados y
+sus respectivas licencias, las cuales aplican EXCLUSIVAMENTE a dichos componentes de
+terceros:
+
+1. AVISO DE MARCAS REGISTRADAS
+   Autodesk(R), AutoCAD(R) y Civil 3D(R) son marcas registradas de Autodesk, Inc.
+   Colombia Top es un proyecto independiente y no esta afiliado, patrocinado ni
+   respaldado por Autodesk, Inc.
+   Microsoft(R), Windows(R), .NET y WebView2 son marcas registradas de Microsoft
+   Corporation.
+
+2. LIBRERIAS DE TERCEROS UTILIZADAS
+   - .NET 10 Runtime (Microsoft Corporation) — MIT License
+     https://github.com/dotnet/runtime/blob/main/LICENSE.TXT
+   - Microsoft.Extensions.Hosting (Microsoft Corporation) — MIT License
+     https://github.com/dotnet/runtime/blob/main/LICENSE.TXT
+   - Microsoft.CodeAnalysis / Roslyn C# Scripting (Microsoft Corporation) — MIT License
+     https://github.com/dotnet/roslyn/blob/main/License.txt
+   - System.Security.Cryptography.ProtectedData (Microsoft Corporation) — MIT License
+     https://github.com/dotnet/runtime/blob/main/LICENSE.TXT
+   - Microsoft.Web.WebView2 (Microsoft Corporation) — Redistribuible bajo terminos de
+     Microsoft WebView2 SDK License
+     https://www.nuget.org/packages/Microsoft.Web.WebView2
+   - ModelContextProtocol SDK (.NET) — Apache License 2.0
+     https://github.com/modelcontextprotocol/csharp-sdk
+
+3. ATRIBUCION DE PORCIONES BASE OPEN-SOURCE (MIT)
+   Algunas porciones iniciales de infraestructura de comunicacion derivan de codigo
+   publicado bajo la licencia MIT que se reproduce abajo unicamente para cumplir con la
+   obligacion de atribucion respecto de esas porciones base de terceros:
+
+   MIT License
+
+   Copyright (c) 2025 lisiting01
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.

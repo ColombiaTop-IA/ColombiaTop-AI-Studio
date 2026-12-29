@@ -1,0 +1,64 @@
+# Colombia Top AI Studio — Autodesk Civil 3D 2027
+
+Suite profesional de **Colombia Top** con inteligencia artificial integrada directamente en **Autodesk Civil 3D 2027**, diseñada para agilizar flujos de trabajo reales de topografía, vías y obras de ingeniería en Colombia: **MAGNA-SIRGAS Origen Nacional CTM12 (EPSG:9377)**, puntos COGO, superficies, alineamientos, perfiles, corredores, secciones transversales, movimiento de tierras, redes bajo norma **RAS** y auditoría de planos.
+
+> **Versión actual:** **`v2.0.0`**  
+> **Licencia:** Software comercial propietario protegido (no es MIT ni código abierto). Consulta [`TERMINOS_DE_USO_LICENCIA.txt`](TERMINOS_DE_USO_LICENCIA.txt), [`DESCARGO_DE_RESPONSABILIDAD.md`](DESCARGO_DE_RESPONSABILIDAD.md) y [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt).
+
+---
+
+## Descarga oficial (`v2.0.0`)
+
+- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.0.0.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.0.0.zip) (`37.68 MB`)
+- **Página de versiones (Releases):** [Ver última versión publicada](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest)
+- **Verificación de integridad (`SHA-256`):**
+  ```text
+  9E73958F74AD9F5557E4D424BFD3560298F0B79E711C67979F20B53E220C753E
+  ```
+
+---
+
+## Requisitos del sistema
+
+- **Sistema operativo:** Windows 10 / 11 (64 bits)
+- **Software base:** Autodesk Civil 3D 2027
+- **Componente web:** Microsoft WebView2 (ya incluido en Windows 11)
+- **No** requiere instalar Python, Node.js, Git ni .NET por separado.
+
+---
+
+## Instalación y activación en 4 pasos
+
+1. **Instalar:** Cierra Autodesk Civil 3D 2027, descomprime **todo** el contenido de `ColombiaTop_AI_Studio_v2.0.0.zip` en una carpeta y ejecuta **`instalar.bat`**.
+2. **Obtener tu código de equipo (`HWID`):** Abre Civil 3D 2027, escribe **`C3DAICHAT`** para abrir el panel **Colombia Top AI Studio**, haz clic en **`🔑 Licencia`** y pulsa **`Copiar HWID`** *(alternativa en línea de comandos: `C3DLICENSE`)*.
+3. **Pedir prueba gratis de 7 días o activar un plan:** Envía tu `HWID` por WhatsApp Business para recibir tu llave firmada **`C3DL1...`**:  
+   👉 [**Solicitar prueba gratis de 7 días por WhatsApp**](https://wa.me/573023853642?text=Hola%20Colombia%20Top,%20acepto%20los%20terminos%20y%20el%20descargo%20de%20responsabilidad%20y%20quiero%20activar%20mi%20prueba%20gratis%20de%207%20dias%20en%20Colombia%20Top%20AI%20Studio)
+4. **Activar y configurar tu IA (modelo BYOK):** Pega tu llave **`C3DL1...`** dentro de **`🔑 Licencia`**, marca la casilla de aceptación del descargo, pulsa **`Activar Licencia`** y conecta tu propia clave API (incluyendo opciones gratuitas como **Google AI Studio**, **NVIDIA NIM** o modelos locales con **Ollama**). Incluye soporte **sin internet en campo hasta por 14 días**.
+
+---
+
+## Aviso legal y licencia propietaria
+
+Este software se distribuye **«tal cual»** como herramienta de apoyo profesional. No sustituye el criterio ni la verificación obligatoria del topógrafo o ingeniero responsable antes de entregar planos, replantear o ejecutar obra (puntos de control, sistema **CTM12**, alturas $h$ vs. $H$, geometría vial, volúmenes, redes **RAS** y resultados asistidos por IA).
+
+**Colombia Top** es una iniciativa independiente y **no está afiliado, patrocinado ni respaldado por Autodesk, Inc.** ni por los proveedores de inteligencia artificial mencionados.
+
+Al descargar, solicitar una llave, instalar o usar el software, aceptas íntegramente:
+- [`DESCARGO_DE_RESPONSABILIDAD.md`](DESCARGO_DE_RESPONSABILIDAD.md)
+- [`TERMINOS_DE_USO_LICENCIA.txt`](TERMINOS_DE_USO_LICENCIA.txt)
+- [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt)
+
+---
+
+## Canales oficiales de Colombia Top
+
+- **YouTube:** https://www.youtube.com/@ColombiaTopIA
+- **WhatsApp Business (Soporte y Licencias):** https://wa.me/573023853642
+- **Comunidad WhatsApp:** https://chat.whatsapp.com/LUhrPP9tppP8KdcXbKRoZA
+- **TikTok:** https://www.tiktok.com/@colombiatopia
+- **Instagram:** https://www.instagram.com/colombiatop.ia/
+- **Facebook:** https://www.facebook.com/profile.php?id=61598181631019
+
+---
+
+© 2026 **Colombia Top**. Todos los derechos reservados.
