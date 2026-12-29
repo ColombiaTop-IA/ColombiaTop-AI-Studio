@@ -13,7 +13,7 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 - **Página de versiones (Releases):** [Ver última versión publicada](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest)
 - **Verificación de integridad (`SHA-256`):**
   ```text
-  9E73958F74AD9F5557E4D424BFD3560298F0B79E711C67979F20B53E220C753E
+  3F84218C79C341B1AD0B51D506125D54A5719E68AD10E1868A6CB722CD553502
   ```
 
 ---
