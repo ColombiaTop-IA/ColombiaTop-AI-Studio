@@ -1,8 +1,8 @@
 # Colombia Top AI Studio — Autodesk Civil 3D 2027
 
-Suite profesional de **Colombia Top** con inteligencia artificial integrada directamente en **Autodesk Civil 3D 2027**, diseñada para agilizar flujos de trabajo reales de topografía, vías y obras de ingeniería en Colombia: **MAGNA-SIRGAS Origen Nacional CTM12 (EPSG:9377)**, puntos COGO, superficies, alineamientos, perfiles, corredores, secciones transversales, movimiento de tierras, redes bajo norma **RAS** y auditoría de planos.
+Suite profesional de **Colombia Top** con inteligencia artificial integrada directamente en **Autodesk Civil 3D 2027**, diseñada para agilizar flujos de trabajo reales de topografía, diseño vial e ingeniería en **cualquier país**: se adapta automáticamente a tu **idioma**, **sistema de coordenadas** (UTM, WGS84, ETRS89, NAD83, SIRGAS, etc.) y **normativa técnica**, incluyendo además un **módulo geodésico y catastral avanzado para Colombia** (**MAGNA-SIRGAS CTM12**, IGAC, INVIAS y RAS).
 
-> **Versión actual:** **`v2.0.0`**  
+> **Versión actual:** **`v2.0.0`** *(Actualizada con perfil **Internacional** por defecto y selector de país/normativa)*  
 > **Licencia:** Software comercial propietario protegido (no es MIT ni código abierto). Consulta [`TERMINOS_DE_USO_LICENCIA.txt`](TERMINOS_DE_USO_LICENCIA.txt), [`DESCARGO_DE_RESPONSABILIDAD.md`](DESCARGO_DE_RESPONSABILIDAD.md) y [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt).
 
 ---
@@ -13,7 +13,7 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 - **Página de versiones (Releases):** [Ver última versión publicada](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest)
 - **Verificación de integridad (`SHA-256`):**
   ```text
-  5E05CE80A9E24750EC1EC4FAC3EADDD0EF95C0D0F1ABD893E18965520F5F73E2
+  C97137200DA14CE9D3CC48060D6CF17803EDBCDFA419C4955499FB2A7D6DB018
   ```
 
 ---
@@ -39,7 +39,7 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 
 ## Aviso legal y licencia propietaria
 
-Este software se distribuye **«tal cual»** como herramienta de apoyo profesional. No sustituye el criterio ni la verificación obligatoria del topógrafo o ingeniero responsable antes de entregar planos, replantear o ejecutar obra (puntos de control, sistema **CTM12**, alturas $h$ vs. $H$, geometría vial, volúmenes, redes **RAS** y resultados asistidos por IA).
+Este software se distribuye **«tal cual»** como herramienta de apoyo profesional. No sustituye el criterio ni la verificación obligatoria del topógrafo o ingeniero responsable antes de entregar planos, replantear o ejecutar obra (puntos de control, sistema de coordenadas, alturas elipsoidales vs. ortométricas, geometría vial, volúmenes, redes hidráulicas y resultados asistidos por IA).
 
 **Colombia Top** es una iniciativa independiente y **no está afiliado, patrocinado ni respaldado por Autodesk, Inc.** ni por los proveedores de inteligencia artificial mencionados.
 
