@@ -9,11 +9,11 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 
 ## Descarga oficial (`v2.0.0`)
 
-- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.0.0.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.0.0.zip) (`37.69 MB`)
+- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.0.0.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.0.0.zip) (`38.16 MB`)
 - **Página de versiones (Releases):** [Ver última versión publicada](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest)
 - **Verificación de integridad (`SHA-256`):**
   ```text
-  2C0278285FD2A8113C11C6C431B893E9278004AF3C0881A6BD067FE16087C8A5
+  5E05CE80A9E24750EC1EC4FAC3EADDD0EF95C0D0F1ABD893E18965520F5F73E2
   ```
 
 ---
