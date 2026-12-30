@@ -2,7 +2,7 @@
 
 Suite profesional de **Colombia Top** con inteligencia artificial integrada directamente en **Autodesk Civil 3D 2027**, diseñada para agilizar flujos de trabajo reales de topografía, diseño vial e ingeniería en **cualquier país**: se adapta automáticamente a tu **idioma**, **sistema de coordenadas** (UTM, WGS84, ETRS89, NAD83, SIRGAS, etc.) y **normativa técnica**, incluyendo además un **módulo geodésico y catastral avanzado para Colombia** (**MAGNA-SIRGAS CTM12**, IGAC, INVIAS y RAS).
 
-> **Versión actual:** **`v2.0.0`** *(Actualizada: **IA libre sin flujos forzados**, **panel de Reglas de Trabajo, Normativa Propia y Prefijo de Capas personalizable**, enfoque **Internacional**, **Manos Libres** directo por voz, **4 pestañas integradas** `Chat / Navegador / YouTube / WhatsApp`, **Visor Satelital `📍 Mi Proyecto`** con exportación **GeoJSON / KML para Google Earth**, asignación directa de **sistema de coordenadas (CRS)** y panel **`📊 Ver uso`** de tokens y cuotas)*  
+> **Versión actual:** **`v2.0.0`** *(Actualizada: **IA libre sin flujos forzados**, **panel de Reglas de Trabajo, Normativa Propia y Prefijo de Capas personalizable**, enfoque **Internacional**, **Manos Libres** directo por voz, **4 pestañas integradas** `Chat / Navegador / YouTube / WhatsApp` con **apertura en 1 clic de planos `.dwg`/`.dwt`/`.dxf`**, **Visor Satelital `📍 Mi Proyecto`** con exportación **GeoJSON / KML para Google Earth**, asignación directa de **sistema de coordenadas (CRS)** y panel **`📊 Ver uso`** de tokens y cuotas)*  
 > **Licencia:** Software comercial propietario protegido (no es MIT ni código abierto). Consulta [`TERMINOS_DE_USO_LICENCIA.txt`](TERMINOS_DE_USO_LICENCIA.txt), [`DESCARGO_DE_RESPONSABILIDAD.md`](DESCARGO_DE_RESPONSABILIDAD.md) y [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt).
 
 ---
@@ -13,7 +13,7 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 - **Página de versiones (Releases):** [Ver última versión publicada](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest)
 - **Verificación de integridad (`SHA-256`):**
   ```text
-  0D87B5DE2BEC217E33C7652AA088B494FAB0210FECACFBEDD863A11F3858EB88
+  DADF09FED1C9EBCAB230CBF0AF9431327770107AC44E61BF34A4917B43C5D8C5
   ```
 
 ---
