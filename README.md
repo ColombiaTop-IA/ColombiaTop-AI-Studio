@@ -9,11 +9,11 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 
 ## Descarga oficial (`v2.0.0`)
 
-- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.0.0.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.0.0.zip) (`38.26 MB`)
+- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.0.0.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.0.0.zip) (`38.45 MB`)
 - **Página de versiones (Releases):** [Ver última versión publicada](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest)
 - **Verificación de integridad (`SHA-256`):**
   ```text
-  EFA620847F6EC47822EF48E71987DE88F6512C5FAA538FBBBC9A24F10450A38D
+  DBBA9F6BD4AA0D167CDDC4CCFB5679DFF5649D3CC60C3845B6F5034A61C54B12
   ```
 
 ---
@@ -34,6 +34,17 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 3. **Pedir prueba gratis de 7 días o activar un plan:** Envía tu `HWID` por WhatsApp Business para recibir tu llave firmada **`C3DL1...`**:  
    👉 [**Solicitar prueba gratis de 7 días por WhatsApp**](https://wa.me/573023853642?text=Hola%20Colombia%20Top,%20acepto%20los%20terminos%20y%20el%20descargo%20de%20responsabilidad%20y%20quiero%20activar%20mi%20prueba%20gratis%20de%207%20dias%20en%20Colombia%20Top%20AI%20Studio)
 4. **Activar, configurar tu IA y personalizar tus reglas (modelo BYOK):** Pega tu llave **`C3DL1...`** dentro de **`🔑 Licencia`**, marca la casilla de aceptación del descargo, pulsa **`Activar Licencia`** (se desbloquean al instante las pestañas **`Navegador`**, **`YouTube`** y **`WhatsApp`** sin reiniciar Civil 3D) y conecta tu propia clave API (incluyendo opciones gratuitas como **Google AI Studio**, **NVIDIA NIM** o modelos locales con **Ollama**). En **`⚙️ Configuración`** puedes elegir tu **país/normativa** (o modo **Personalizado**), definir tu propio **prefijo de capas** (o dejarlo vacío) y escribir o cargar un archivo **`.txt` / `.md`** con tus **reglas de trabajo** permanentes. Incluye soporte **sin internet en campo hasta por 14 días**.
+
+---
+
+## Desinstalación limpia (sin residuos)
+
+Si decides no continuar usando el software, puedes retirarlo por completo **sin afectar tus planos (`.dwg`, `.dwt`, `.csv`), carpetas de proyecto ni Autodesk Civil 3D**:
+- Desde **Configuración de Windows → Aplicaciones instaladas → `Colombia Top AI Studio` → Desinstalar**,
+- Desde el **Menú Inicio → `Colombia Top AI Studio` → `Desinstalar Colombia Top AI Studio`**, o
+- Ejecutando **`desinstalar.bat`** dentro de la carpeta descomprimida.
+
+Si tienes archivos descargados (WhatsApp / Navegador), el desinstalador te preguntará antes de limpiar si deseas guardar una copia en tu carpeta `Documentos`.
 
 ---
 
