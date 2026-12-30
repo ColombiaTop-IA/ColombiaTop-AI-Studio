@@ -13,7 +13,7 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 - **Página de versiones (Releases):** [Ver última versión publicada](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest)
 - **Verificación de integridad (`SHA-256`):**
   ```text
-  303BF8D8795CDE806A4C9CBEDE567F948A36A51F2DF9F2D489C3DD1C99B47B5E
+  EFA620847F6EC47822EF48E71987DE88F6512C5FAA538FBBBC9A24F10450A38D
   ```
 
 ---
@@ -33,7 +33,7 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 2. **Obtener tu código de equipo (`HWID`):** Abre Civil 3D 2027, escribe **`C3DAICHAT`** para abrir el panel **Colombia Top AI Studio**, haz clic en **`🔑 Licencia`** y pulsa **`Copiar HWID`** *(alternativa en línea de comandos: `C3DLICENSE`)*.
 3. **Pedir prueba gratis de 7 días o activar un plan:** Envía tu `HWID` por WhatsApp Business para recibir tu llave firmada **`C3DL1...`**:  
    👉 [**Solicitar prueba gratis de 7 días por WhatsApp**](https://wa.me/573023853642?text=Hola%20Colombia%20Top,%20acepto%20los%20terminos%20y%20el%20descargo%20de%20responsabilidad%20y%20quiero%20activar%20mi%20prueba%20gratis%20de%207%20dias%20en%20Colombia%20Top%20AI%20Studio)
-4. **Activar, configurar tu IA y personalizar tus reglas (modelo BYOK):** Pega tu llave **`C3DL1...`** dentro de **`🔑 Licencia`**, marca la casilla de aceptación del descargo, pulsa **`Activar Licencia`** y conecta tu propia clave API (incluyendo opciones gratuitas como **Google AI Studio**, **NVIDIA NIM** o modelos locales con **Ollama**). En **`⚙️ Configuración`** puedes elegir tu **país/normativa** (o modo **Personalizado**), definir tu propio **prefijo de capas** (o dejarlo vacío) y escribir o cargar un archivo **`.txt` / `.md`** con tus **reglas de trabajo** permanentes. Incluye soporte **sin internet en campo hasta por 14 días**.
+4. **Activar, configurar tu IA y personalizar tus reglas (modelo BYOK):** Pega tu llave **`C3DL1...`** dentro de **`🔑 Licencia`**, marca la casilla de aceptación del descargo, pulsa **`Activar Licencia`** (se desbloquean al instante las pestañas **`Navegador`**, **`YouTube`** y **`WhatsApp`** sin reiniciar Civil 3D) y conecta tu propia clave API (incluyendo opciones gratuitas como **Google AI Studio**, **NVIDIA NIM** o modelos locales con **Ollama**). En **`⚙️ Configuración`** puedes elegir tu **país/normativa** (o modo **Personalizado**), definir tu propio **prefijo de capas** (o dejarlo vacío) y escribir o cargar un archivo **`.txt` / `.md`** con tus **reglas de trabajo** permanentes. Incluye soporte **sin internet en campo hasta por 14 días**.
 
 ---
 
