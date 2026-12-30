@@ -2,18 +2,18 @@
 
 Suite profesional de **Colombia Top** con inteligencia artificial integrada directamente en **Autodesk Civil 3D 2027**, diseñada para agilizar flujos de trabajo reales de topografía, diseño vial e ingeniería en **cualquier país**: se adapta automáticamente a tu **idioma**, **sistema de coordenadas** (UTM, WGS84, ETRS89, NAD83, SIRGAS, etc.) y **normativa técnica**, incluyendo además un **módulo geodésico y catastral avanzado para Colombia** (**MAGNA-SIRGAS CTM12**, IGAC, INVIAS y RAS).
 
-> **Versión actual:** **`v2.0.0`** *(Actualizada: **IA libre sin flujos forzados**, **panel de Reglas de Trabajo, Normativa Propia y Prefijo de Capas personalizable**, enfoque **Internacional**, **Manos Libres** directo por voz, **4 pestañas integradas** `Chat / Navegador / YouTube / WhatsApp` con **apertura en 1 clic de planos `.dwg`/`.dwt`/`.dxf`**, **Visor Satelital `📍 Mi Proyecto`** con exportación **GeoJSON / KML para Google Earth**, asignación directa de **sistema de coordenadas (CRS)** y panel **`📊 Ver uso`** de tokens y cuotas)*  
+> **Versión actual:** **`v2.0.0`** *(Actualizada: **aviso automático de nuevas versiones**, **IA libre sin flujos forzados**, **panel de Reglas de Trabajo, Normativa Propia y Prefijo de Capas personalizable**, enfoque **Internacional**, **Manos Libres** directo por voz, **4 pestañas integradas** `Chat / Navegador / YouTube / WhatsApp` con **apertura en 1 clic de planos `.dwg`/`.dwt`/`.dxf`**, **Visor Satelital `📍 Mi Proyecto`** con exportación **GeoJSON / KML para Google Earth**, asignación directa de **sistema de coordenadas (CRS)**, panel **`📊 Ver uso`** y **desinstalación limpia sin residuos**)*  
 > **Licencia:** Software comercial propietario protegido (no es MIT ni código abierto). Consulta [`TERMINOS_DE_USO_LICENCIA.txt`](TERMINOS_DE_USO_LICENCIA.txt), [`DESCARGO_DE_RESPONSABILIDAD.md`](DESCARGO_DE_RESPONSABILIDAD.md) y [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt).
 
 ---
 
 ## Descarga oficial (`v2.0.0`)
 
-- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.0.0.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.0.0.zip) (`38.45 MB`)
+- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.0.0.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.0.0.zip) (`38.46 MB`)
 - **Página de versiones (Releases):** [Ver última versión publicada](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest)
 - **Verificación de integridad (`SHA-256`):**
   ```text
-  DBBA9F6BD4AA0D167CDDC4CCFB5679DFF5649D3CC60C3845B6F5034A61C54B12
+  5F66A5ED421D2AF62212D305CCAFF9E8FC0CF214B537996AB3F653F76598CEBE
   ```
 
 ---
