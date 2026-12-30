@@ -2,18 +2,18 @@
 
 Suite profesional de **Colombia Top** con inteligencia artificial integrada directamente en **Autodesk Civil 3D 2027**, diseñada para agilizar flujos de trabajo reales de topografía, diseño vial e ingeniería en **cualquier país**: se adapta automáticamente a tu **idioma**, **sistema de coordenadas** (UTM, WGS84, ETRS89, NAD83, SIRGAS, etc.) y **normativa técnica**, incluyendo además un **módulo geodésico y catastral avanzado para Colombia** (**MAGNA-SIRGAS CTM12**, IGAC, INVIAS y RAS).
 
-> **Versión actual:** **`v2.0.0`** *(Actualizada con perfil **Internacional** por defecto y selector de país/normativa)*  
+> **Versión actual:** **`v2.0.0`** *(Actualizada: enfoque **Internacional**, **Manos Libres** directo por voz, **4 pestañas integradas** `Chat / Navegador / YouTube / WhatsApp`, **Visor Satelital `📍 Mi Proyecto`** con exportación **GeoJSON / KML para Google Earth**, y panel **`📊 Ver uso`** de tokens y cuotas)*  
 > **Licencia:** Software comercial propietario protegido (no es MIT ni código abierto). Consulta [`TERMINOS_DE_USO_LICENCIA.txt`](TERMINOS_DE_USO_LICENCIA.txt), [`DESCARGO_DE_RESPONSABILIDAD.md`](DESCARGO_DE_RESPONSABILIDAD.md) y [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt).
 
 ---
 
 ## Descarga oficial (`v2.0.0`)
 
-- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.0.0.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.0.0.zip) (`38.16 MB`)
+- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.0.0.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.0.0.zip) (`38.25 MB`)
 - **Página de versiones (Releases):** [Ver última versión publicada](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest)
 - **Verificación de integridad (`SHA-256`):**
   ```text
-  649B1630346DC92ACA8EEB6B8E9D710476C48D1599539F2AE416E6FD09C8ACB3
+  636696067030180B3739CFF78C17788713D3753D6C9BF8A800972E8338D3563C
   ```
 
 ---
