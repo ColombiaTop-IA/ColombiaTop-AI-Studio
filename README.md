@@ -2,6 +2,8 @@
 
 Suite profesional de **Colombia Top** con inteligencia artificial integrada directamente en **Autodesk Civil 3D 2027**, diseñada para agilizar flujos de trabajo reales de topografía, diseño vial e ingeniería en **cualquier país**: se adapta automáticamente a tu **idioma**, **sistema de coordenadas** (UTM, WGS84, ETRS89, NAD83, SIRGAS, etc.) y **normativa técnica**, incluyendo además un **módulo geodésico y catastral avanzado para Colombia** (**MAGNA-SIRGAS CTM12**, IGAC, INVIAS y RAS).
 
+> **Página oficial de descarga (recomendada):** [**colombiatop-ia.github.io/ColombiaTop-AI-Studio**](https://colombiatop-ia.github.io/ColombiaTop-AI-Studio/)
+
 > **Versión actual:** **`v2.1.3`** *(Actualizada: **respuestas en ~2 segundos** con **`Gemini 3.5 Flash-Lite`** recomendado, **creación directa de capas**, **abscisas/estacas configurables (`10 m / 5 m`)** en alineamientos, **dictado por voz sin cortes (`🎙️ Alt+V`)**, **failover automático `25 s` / `503`**, **radiografía viva del plano**, **Puente QGIS Desktop (`.qgs`)**, **ArcGIS Online / REST**, **capas WMS/XYZ**, **importación `.geojson`/`.kml`/`.kmz`**, **dibujo Satélite → Civil 3D**, aviso automático de actualizaciones, 4 pestañas integradas, panel **`📊 Ver uso`** y desinstalación sin residuos)*  
 > **Licencia:** Software comercial propietario protegido (no es MIT ni código abierto). Consulta [`TERMINOS_DE_USO_LICENCIA.txt`](TERMINOS_DE_USO_LICENCIA.txt), [`DESCARGO_DE_RESPONSABILIDAD.md`](DESCARGO_DE_RESPONSABILIDAD.md) y [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt).
 

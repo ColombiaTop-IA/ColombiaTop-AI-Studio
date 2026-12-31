@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colombia Top AI Studio — IA integrada en Autodesk Civil 3D 2027</title>
+  <meta name="description" content="Suite de inteligencia artificial integrada directamente dentro de Autodesk Civil 3D 2027. De puntos de campo a superficies, alineamientos, perfiles, volúmenes, satélite y QGIS sin Python.">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Colombia Top AI Studio — IA integrada en Autodesk Civil 3D 2027">
+  <meta property="og:description" content="Prueba gratis 7 días. Puntos COGO, superficies, alineamientos, perfiles, WhatsApp, dictado por voz y puente QGIS dentro de Civil 3D 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:image" content="assets/logo-colombia-top.png">
+  <link rel="icon" type="image/png" href="assets/logo-colombia-top.png">
+  <style>
+    :root {
+      --bg: #050C18;
+      --surface: #0B1628;
+      --surface-alt: #0E1C33;
+      --border: #172B49;
+      --border-strong: #24406B;
+      --cyan: #06B6D4;
+      --cyan-soft: rgba(6, 182, 212, 0.14);
+      --gold: #F5B41E;
+      --gold-soft: rgba(245, 180, 30, 0.14);
+      --wa: #25D366;
+      --wa-dark: #072011;
+      --text: #F1F5F9;
+      --muted: #94A3B8;
+      --max: 1120px;
+      --radius: 10px;
+      --radius-sm: 6px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    a {
+      color: var(--cyan);
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #67E8F9;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--gold);
+      color: #050C18;
+      font-weight: 700;
+      padding: 0.75rem 1rem;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      left: 0.75rem;
+      top: 0.75rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .container {
+      width: 100%;
+      max-width: calc(var(--max) + 2rem);
+      padding-inline: 1.15rem;
+      margin-inline: auto;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(5, 12, 24, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+      min-height: 3.75rem;
+      padding-block: 0.45rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.94rem;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      min-width: 0;
+    }
+
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .brand-sub {
+      color: var(--cyan);
+      font-weight: 600;
+    }
+
+    @media (min-width: 440px) {
+      .brand {
+        font-size: 1rem;
+        gap: 0.65rem;
+      }
+
+      .brand img {
+        width: 40px;
+        height: 40px;
+      }
+    }
+
+    @media (max-width: 399px) {
+      .brand-sub {
+        display: none;
+      }
+    }
+
+    .site-nav {
+      display: none;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .site-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .site-nav a:hover {
+      color: var(--text);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    @media (min-width: 860px) {
+      .site-nav {
+        display: flex;
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.95rem;
+      line-height: 1.2;
+      padding: 0.78rem 1.2rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .btn { transition: none; }
+    }
+
+    .btn-sm {
+      padding: 0.5rem 0.85rem;
+      font-size: 0.85rem;
+    }
+
+    .btn-primary {
+      background: var(--cyan);
+      color: #03131A;
+    }
+
+    .btn-primary:hover {
+      background: #22D3EE;
+      color: #03131A;
+    }
+
+    .btn-wa {
+      background: var(--wa);
+      color: var(--wa-dark);
+    }
+
+    .btn-wa:hover {
+      background: #4ADE80;
+      color: var(--wa-dark);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--cyan);
+      color: #E0F7FA;
+      background: var(--cyan-soft);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #161002;
+    }
+
+    .btn-gold:hover {
+      background: #FBBF24;
+      color: #161002;
+    }
+
+    .header-actions .btn-wa-header {
+      display: none;
+    }
+
+    @media (min-width: 520px) {
+      .header-actions .btn-wa-header {
+        display: inline-flex;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding-block: 3rem 3.5rem;
+      border-bottom: 1px solid var(--border);
+      background:
+        radial-gradient(ellipse 75% 55% at 50% 0%, rgba(6, 182, 212, 0.13), transparent 70%),
+        var(--bg);
+    }
+
+    .contour-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.22;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 52rem;
+    }
+
+    .version-line {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.35rem 0.75rem;
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      background: rgba(11, 22, 40, 0.85);
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .version-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--wa);
+      flex-shrink: 0;
+    }
+
+    .version-tag {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.9rem, 4.6vw, 3.15rem);
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      color: var(--text);
+      max-width: 22ch;
+    }
+
+    .hero-lead {
+      margin: 0 0 1.75rem;
+      font-size: clamp(1.02rem, 2vw, 1.18rem);
+      color: #CBD5E1;
+      max-width: 60ch;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    @media (min-width: 600px) {
+      .hero-cta-group {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+    }
+
+    .release-meta {
+      margin: 0 0 1.75rem;
+      font-size: 0.86rem;
+      color: var(--muted);
+      max-width: 65ch;
+    }
+
+    .release-meta a {
+      color: #CBD5E1;
+    }
+
+    .compat-notice {
+      padding: 0.95rem 1.1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      max-width: 62ch;
+    }
+
+    .compat-notice strong {
+      color: var(--text);
+    }
+
+    .compat-notice a {
+      color: var(--gold);
+      font-weight: 600;
+      display: inline-block;
+      margin-top: 0.35rem;
+    }
+
+    .compat-notice a:hover {
+      color: #FCD34D;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: 3.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-alt {
+      background: var(--surface);
+    }
+
+    .section-head {
+      max-width: 48rem;
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      margin: 0 0 0.6rem;
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    h3 {
+      margin: 0 0 0.4rem;
+      font-size: 1.08rem;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .section-lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 64ch;
+    }
+
+    /* Demo Video Facade */
+    .demo-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .demo-tab {
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #CBD5E1;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.6rem 0.9rem;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .demo-tab:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+
+    .demo-tab[aria-pressed="true"] {
+      background: var(--cyan-soft);
+      border-color: var(--cyan);
+      color: var(--text);
+    }
+
+    .video-frame {
+      position: relative;
+      width: 100%;
+      max-width: 880px;
+      aspect-ratio: 16 / 9;
+      background: #02060D;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .video-frame img,
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      object-fit: cover;
+    }
+
+    .video-play-btn {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      background: linear-gradient(180deg, rgba(5, 12, 24, 0.25) 0%, rgba(5, 12, 24, 0.65) 100%);
+      border: 0;
+      color: var(--text);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      padding: 1rem;
+    }
+
+    .video-play-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 68px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--gold);
+      color: #050C18;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    .video-play-btn:hover .video-play-icon {
+      background: #FBBF24;
+    }
+
+    .video-play-label {
+      padding: 0.32rem 0.85rem;
+      border-radius: 999px;
+      background: rgba(5, 12, 24, 0.84);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.92rem;
+    }
+
+    .video-caption {
+      margin: 0.75rem 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Feature list (structured grid with clean hairline borders, no shadow spam) */
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem 2.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    @media (min-width: 720px) {
+      .features-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .feature-item {
+      padding-top: 1.15rem;
+      border-top: 1px solid var(--border-strong);
+    }
+
+    .feature-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+      max-width: 56ch;
+    }
+
+    /* Installation steps (real sequence) */
+    .steps-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 820px) {
+      .steps-list {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .step-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      background: var(--cyan-soft);
+      border: 1px solid var(--cyan);
+      color: var(--cyan);
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .step-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .step-item code {
+      background: #050C18;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 0.08rem 0.35rem;
+      font-size: 0.86em;
+      color: #E2E8F0;
+    }
+
+    .smartscreen-note {
+      margin-top: 1.5rem;
+      padding: 1.1rem 1.25rem;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+      font-size: 0.92rem;
+      color: #CBD5E1;
+      max-width: 74ch;
+    }
+
+    .smartscreen-note strong {
+      color: var(--text);
+    }
+
+    .smartscreen-note p {
+      margin: 0.35rem 0 0;
+    }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 640px) {
+      .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1020px) {
+      .pricing-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .plan {
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+    }
+
+    .plan-featured {
+      border-color: var(--gold);
+      background: linear-gradient(180deg, rgba(245, 180, 30, 0.08) 0%, var(--bg) 52%);
+    }
+
+    .plan-tag {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+    }
+
+    .plan-term {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 0.85rem;
+    }
+
+    .plan-price {
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      line-height: 1.15;
+    }
+
+    .plan-usd {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-top: 0.2rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .plan-founder {
+      padding: 0.55rem 0.7rem;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+      color: #FDE68A;
+      margin-bottom: 0.9rem;
+    }
+
+    .plan-desc {
+      margin: 0 0 1.25rem;
+      font-size: 0.9rem;
+      color: #CBD5E1;
+      flex-grow: 1;
+    }
+
+    .plan .btn {
+      width: 100%;
+    }
+
+    .payment-bar {
+      margin-top: 1.5rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+      max-width: 72ch;
+    }
+
+    .payment-bar strong {
+      color: var(--text);
+    }
+
+    /* FAQ Accordion (Modern Web Guidance) */
+    .accordion {
+      max-width: 48rem;
+    }
+
+    .accordion details {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .accordion details:first-of-type {
+      border-top: 1px solid var(--border);
+    }
+
+    .accordion summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 1.05rem 0.25rem;
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .accordion summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .accordion summary:hover {
+      color: var(--cyan);
+    }
+
+    .accordion summary::before {
+      content: "";
+      inline-size: 1em;
+      block-size: 1em;
+      flex-shrink: 0;
+      background-color: var(--cyan);
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat center / contain;
+      rotate: -90deg;
+    }
+
+    .accordion details[open] > summary::before {
+      rotate: 0deg;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .accordion summary::before {
+        transition: rotate 0.2s ease;
+      }
+
+      .accordion details::details-content {
+        transition: block-size, content-visibility, display;
+        transition-duration: 0.28s;
+        transition-timing-function: ease-in-out;
+        transition-behavior: allow-discrete;
+      }
+    }
+
+    .accordion details::details-content {
+      interpolate-size: allow-keywords;
+      overflow: clip;
+      contain: layout;
+    }
+
+    .accordion details:not([open])::details-content {
+      block-size: 0;
+    }
+
+    .faq-body {
+      padding: 0 0.25rem 1.15rem 1.65rem;
+      color: var(--muted);
+      font-size: 0.94rem;
+      max-width: 66ch;
+    }
+
+    .faq-body p {
+      margin: 0;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding-block: 2.5rem 3rem;
+      background: #030810;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    @media (min-width: 720px) {
+      .footer-grid {
+        grid-template-columns: 1.4fr 1fr 1fr;
+      }
+    }
+
+    .footer-title {
+      color: var(--text);
+      font-weight: 700;
+      margin: 0 0 0.65rem;
+      font-size: 0.92rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    .footer-legal {
+      border-top: 1px solid var(--border);
+      padding-top: 1.25rem;
+      font-size: 0.82rem;
+      line-height: 1.5;
+      max-width: 78ch;
+    }
+
+    .footer-legal p {
+      margin: 0 0 0.4rem;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">
+        <img src="assets/logo-colombia-top.png" alt="Colombia Top" width="40" height="40" fetchpriority="high">
+        <span>Colombia Top <span class="brand-sub">AI Studio</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#demo">Demo</a>
+        <a href="#instalar">Cómo instalar</a>
+        <a href="#precios">Precios</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-wa btn-sm btn-wa-header" href="https://wa.me/573023853642?text=Hola%20Colombia%20Top%2C%20quiero%20activar%20mi%20prueba%20gratis%20de%207%20dias%20en%20Colombia%20Top%20AI%20Studio">WhatsApp</a>
+        <a class="btn btn-primary btn-sm" id="btn-download-nav" href="https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.1.3.zip">Descargar</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <svg class="contour-bg" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="#06B6D4" stroke-width="1">
+          <path d="M-80,410 C180,310 340,460 560,340 C780,220 960,320 1280,190"/>
+          <path d="M-80,370 C190,265 360,415 585,295 C805,175 985,270 1280,145"/>
+          <path d="M-80,325 C200,220 385,370 615,245 C830,130 1010,220 1280,100"/>
+          <path d="M-80,275 C215,170 405,315 645,195 C860,85 1030,165 1280,55"/>
+          <path d="M-80,450 C175,355 320,495 540,385 C760,270 940,375 1280,240" stroke="#F5B41E" opacity="0.55"/>
+          <path d="M680,15 C780,95 930,65 1060,155 C1150,215 1210,200 1280,260"/>
+          <path d="M740,-20 C840,55 965,30 1095,120 C1175,175 1225,165 1280,220"/>
+        </g>
+      </svg>
+
+      <div class="container">
+        <div class="hero-inner">
+        <div class="version-line" id="release-badge" aria-live="polite">
+          <span class="version-dot" aria-hidden="true"></span>
+          <span>Última versión disponible:</span>
+          <span class="version-tag" id="release-version">v2.1.3</span>
+          <span id="release-size">· 38.51 MB</span>
+        </div>
+
+        <h1>Inteligencia artificial integrada dentro de Autodesk Civil 3D 2027</h1>
+
+        <p class="hero-lead">
+          De puntos de campo a superficies, alineamientos, perfiles, volúmenes, mapas satelitales y QGIS sin salir de Civil 3D. Sin Python y sin programas aparte.
+        </p>
+
+        <div class="hero-cta-group">
+          <a class="btn btn-primary" id="btn-download-hero" href="https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.1.3.zip">
+            Descargar última versión (Gratis 7 días)
+          </a>
+          <a class="btn btn-wa" href="https://wa.me/573023853642?text=Hola%20Colombia%20Top%2C%20quiero%20activar%20mi%20prueba%20gratis%20de%207%20dias%20en%20Colombia%20Top%20AI%20Studio">
+            Pedir prueba gratis por WhatsApp
+          </a>
+        </div>
+
+        <p class="release-meta" id="release-meta">
+          Descarga directa siempre actualizada desde <a href="https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest">GitHub Releases</a>.
+          <span id="release-date"></span>
+          <span id="release-notes"></span>
+        </p>
+
+        <div class="compat-notice">
+          <strong>Compatibilidad actual:</strong> hoy funciona en <strong>Autodesk Civil 3D 2027</strong> (Windows 10/11 64 bits). ¿Trabajas en <strong>Civil 3D 2025, 2026 o una versión anterior</strong>?<br>
+          <a href="https://wa.me/573023853642?text=Hola%20Colombia%20Top%2C%20uso%20Civil%203D%20(escribe%20tu%20version)%20y%20quiero%20que%20me%20avisen%20cuando%20salga%20compatible">Escríbenos tu versión por WhatsApp para avisarte cuando esté disponible</a>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Míralo trabajando dentro de Civil 3D 2027</h2>
+          <p class="section-lead">Videos reales grabados en pantalla, sin montajes. Elige cuál ver.</p>
+        </div>
+
+        <div class="demo-tabs" role="group" aria-label="Seleccionar video de demostración">
+          <button type="button" class="demo-tab" data-video-id="JfX1Q3uIatI" data-video-title="Del Excel al plano completo en Civil 3D" aria-pressed="true">
+            Del Excel al plano completo en Civil 3D
+          </button>
+          <button type="button" class="demo-tab" data-video-id="S4xoB-HX4RI" data-video-title="Satélite, Google Earth y QGIS 4.0 en 1 clic" aria-pressed="false">
+            Satélite, Google Earth y QGIS 4.0 en 1 clic
+          </button>
+          <button type="button" class="demo-tab" data-video-id="4Bvt3YGFRTs" data-video-title="Instalación y activación paso a paso" aria-pressed="false">
+            Instalación y activación paso a paso
+          </button>
+        </div>
+
+        <div class="video-frame" id="video-container">
+          <img id="video-poster" src="https://i.ytimg.com/vi/JfX1Q3uIatI/hqdefault.jpg" alt="Vista previa: Del Excel al plano completo en Civil 3D" width="1280" height="720" loading="lazy">
+          <button type="button" class="video-play-btn" id="video-play-btn" aria-label="Reproducir demo: Del Excel al plano completo en Civil 3D">
+            <span class="video-play-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><polygon points="9,6 19,12 9,18"/></svg>
+            </span>
+            <span class="video-play-label" id="video-play-label">Reproducir video (4:05)</span>
+          </button>
+        </div>
+        <p class="video-caption" id="video-caption">Del Excel al plano completo en Civil 3D — reproducción bajo demanda sin afectar la velocidad de carga.</p>
+      </div>
+    </section>
+
+    <section id="funciones" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Qué resuelve en tu trabajo diario</h2>
+          <p class="section-lead">Diseñado para topógrafos e ingenieros que no quieren perder horas en tareas repetitivas ni aprender a programar.</p>
+        </div>
+
+        <ul class="features-grid">
+          <li class="feature-item">
+            <h3>Flujo completo de topografía y vías</h3>
+            <p>Importa puntos COGO, crea capas con tu propio prefijo, arma superficies TIN, alineamientos con progresivas y estacas configurables, perfiles longitudinales, secciones y reportes de volúmenes.</p>
+          </li>
+          <li class="feature-item">
+            <h3>WhatsApp y dictado por voz (Alt+V) dentro de Civil 3D</h3>
+            <p>Recibe levantamientos <code>.csv</code>, <code>.dwg</code>, <code>.kml</code> o <code>.geojson</code> desde campo en la pestaña WhatsApp y pásalos directo al plano o dicta tus órdenes sin cambiar de ventana.</p>
+          </li>
+          <li class="feature-item">
+            <h3>Puente SIG en 1 clic</h3>
+            <p>Visualiza tu proyecto sobre satélite, dibuja puntos o polígonos sobre la imagen hacia Civil 3D y exporta directo a Google Earth Pro, QGIS Desktop (<code>.qgs</code>) y ArcGIS Online o capas WMS.</p>
+          </li>
+          <li class="feature-item">
+            <h3>Tu propia IA (incluso gratis) y 14 días sin internet</h3>
+            <p>Conecta tus propias claves gratuitas (Google AI Studio, NVIDIA NIM u Ollama local), define tus reglas de trabajo y adapta el idioma, sistema de coordenadas y normativa de cualquier país.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="instalar" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Instalación y prueba gratis en 3 pasos</h2>
+          <p class="section-lead">No necesitas instalar Python, Node.js, Git ni .NET por separado.</p>
+        </div>
+
+        <ol class="steps-list">
+          <li class="step-item">
+            <span class="step-num">1</span>
+            <h3>Descarga e instala</h3>
+            <p>Cierra Civil 3D 2027, descomprime todo el archivo <code>.zip</code> en una carpeta y ejecuta <code>instalar.bat</code>. Queda registrado en Windows para poder desinstalarlo limpio cuando quieras.</p>
+          </li>
+          <li class="step-item">
+            <span class="step-num">2</span>
+            <h3>Copia tu código de equipo</h3>
+            <p>Abre Civil 3D 2027, escribe el comando <code>C3DAICHAT</code> para abrir el panel, entra a <strong>Licencia</strong> y pulsa <strong>Copiar HWID</strong>.</p>
+          </li>
+          <li class="step-item">
+            <span class="step-num">3</span>
+            <h3>Activa tus 7 días gratis</h3>
+            <p>Envía ese código por WhatsApp. Recibes tu llave firmada <code>C3DL1...</code>, la pegas en el panel y se desbloquean al instante las pestañas Chat, Navegador, YouTube y WhatsApp.</p>
+          </li>
+        </ol>
+
+        <div class="smartscreen-note">
+          <strong>¿Windows mostró «Windows protegió su PC» al abrir <code>instalar.bat</code>?</strong>
+          <p>Es el aviso estándar de Microsoft para instaladores nuevos sin firma comercial de pago. Haz clic en <strong>Más información</strong> y luego en <strong>Ejecutar de todas formas</strong>. Puedes comprobar la huella <code>SHA-256</code> exacta en <a href="https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest">GitHub Releases</a> y desinstalar en cualquier momento desde Configuración de Windows → Aplicaciones instaladas, sin tocar tus planos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="precios" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Planes y precios claros</h2>
+          <p class="section-lead">Sin contratos ni cobros automáticos. Cada licencia funciona con tu propia clave de IA (incluyendo opciones gratuitas), así que no pagas recargos por uso.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="plan">
+            <h3>Prueba gratis</h3>
+            <div class="plan-term">7 días · 1 PC</div>
+            <div class="plan-price">$0</div>
+            <div class="plan-usd">Sin tarjeta ni compromiso</div>
+            <p class="plan-desc">Acceso completo a todas las funciones atado a tu equipo para probarlo en un proyecto real antes de pagar.</p>
+            <a class="btn btn-wa" href="https://wa.me/573023853642?text=Hola%20Colombia%20Top%2C%20quiero%20activar%20mi%20prueba%20gratis%20de%207%20dias%20en%20Colombia%20Top%20AI%20Studio">Activar prueba gratis</a>
+          </article>
+
+          <article class="plan">
+            <h3>Mensual</h3>
+            <div class="plan-term">30 días · 1 PC</div>
+            <div class="plan-price">$89.000 COP</div>
+            <div class="plan-usd">$29 USD exterior</div>
+            <p class="plan-desc">Ideal para sacar un levantamiento o entrega puntual este mes.</p>
+            <a class="btn btn-outline" href="https://wa.me/573023853642?text=Hola%20Colombia%20Top%2C%20me%20interesa%20el%20Plan%20Mensual%20(%2489.000%20COP%20%2F%20%2429%20USD)%20de%20Colombia%20Top%20AI%20Studio">Pedir plan mensual</a>
+          </article>
+
+          <article class="plan plan-featured">
+            <span class="plan-tag">Más elegido</span>
+            <h3>Trimestral</h3>
+            <div class="plan-term">90 días · 1 PC</div>
+            <div class="plan-price">$199.000 COP</div>
+            <div class="plan-usd">$65 USD exterior</div>
+            <div class="plan-founder">Cupo Fundador (primeros 20): <strong>$149.000 COP / $49 USD</strong></div>
+            <p class="plan-desc">Cubre la duración típica de un contrato de topografía o consultoría sin renovar cada 30 días.</p>
+            <a class="btn btn-gold" href="https://wa.me/573023853642?text=Hola%20Colombia%20Top%2C%20me%20interesa%20el%20Plan%20Trimestral%20(Cupo%20Fundador)%20de%20Colombia%20Top%20AI%20Studio">Pedir plan trimestral</a>
+          </article>
+
+          <article class="plan">
+            <h3>Anual Pro</h3>
+            <div class="plan-term">365 días · 1 PC</div>
+            <div class="plan-price">$590.000 COP</div>
+            <div class="plan-usd">$189 USD exterior</div>
+            <div class="plan-founder">Cupo Fundador (primeros 20): <strong>$450.000 COP / $139 USD</strong></div>
+            <p class="plan-desc">Todo un año de trabajo e incluye todas las actualizaciones publicadas durante tu vigencia.</p>
+            <a class="btn btn-outline" href="https://wa.me/573023853642?text=Hola%20Colombia%20Top%2C%20me%20interesa%20el%20Plan%20Anual%20Pro%20(Cupo%20Fundador)%20de%20Colombia%20Top%20AI%20Studio">Pedir plan anual</a>
+          </article>
+
+          <article class="plan">
+            <h3>Oficina / Consorcio</h3>
+            <div class="plan-term">365 días · 3 PCs</div>
+            <div class="plan-price">$1.390.000 COP</div>
+            <div class="plan-usd">$449 USD exterior</div>
+            <p class="plan-desc">Pensado para empresas consultoras, consorcios viales o equipos de catastro con varios puestos.</p>
+            <a class="btn btn-outline" href="https://wa.me/573023853642?text=Hola%20Colombia%20Top%2C%20me%20interesa%20el%20Plan%20Oficina%20%2F%20Consorcio%20(3%20PCs)%20de%20Colombia%20Top%20AI%20Studio">Consultar para oficina</a>
+          </article>
+        </div>
+
+        <p class="payment-bar">
+          <strong>Medios de pago:</strong> en Colombia por <strong>Nequi</strong> o llave <strong>Bre-B</strong>. Desde el exterior por <strong>PayPal</strong>. La activación se entrega directamente por WhatsApp una vez confirmado el pago y tu código <code>HWID</code>.
+        </p>
+      </div>
+    </section>
+
+    <section id="preguntas" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Preguntas frecuentes</h2>
+        </div>
+
+        <div class="accordion" aria-label="Preguntas frecuentes sobre Colombia Top AI Studio">
+          <details>
+            <summary>¿Tengo que pagar suscripciones aparte de inteligencia artificial?</summary>
+            <div class="faq-body">
+              <p>No es obligatorio. El programa funciona con tu propia clave (modelo BYOK), así que puedes usar opciones gratuitas como Google AI Studio (Gemini), NVIDIA NIM o modelos locales sin internet con Ollama. Si ya pagas otra IA compatible, también puedes conectarla.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Sirve si uso Civil 3D 2025, 2026 o una versión anterior?</summary>
+            <div class="faq-body">
+              <p>Hoy la versión oficial funciona en Autodesk Civil 3D 2027. Estamos midiendo cuánta demanda real hay por cada versión (2025, 2026 y anteriores) para priorizar el soporte multiversión. Si usas otra versión, escríbenos por WhatsApp indicando cuál tienes y te avisamos apenas salga.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Sirve fuera de Colombia?</summary>
+            <div class="faq-body">
+              <p>Sí. En Configuración puedes elegir tu país, sistema de coordenadas (UTM, WGS84, ETRS89, NAD83, SIRGAS, etc.), tu propio prefijo de capas y tus reglas permanentes en un archivo de texto. Además incluye un módulo específico para Colombia (MAGNA-SIRGAS CTM12, IGAC, INVIAS y RAS).</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Por qué sale aviso de Windows al abrir instalar.bat y cómo lo desinstalo?</summary>
+            <div class="faq-body">
+              <p>Windows muestra un aviso genérico cuando un instalador no tiene certificado comercial de pago. Haz clic en «Más información» y «Ejecutar de todas formas». Cuando quieras retirarlo, ve a Configuración de Windows → Aplicaciones instaladas → Colombia Top AI Studio → Desinstalar. No borra tus planos ni altera Civil 3D.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary>¿Qué pasa cuando sale una versión nueva?</summary>
+            <div class="faq-body">
+              <p>El botón de descarga de esta página siempre toma automáticamente la última versión publicada en GitHub Releases. Además, si ya lo tienes instalado, el panel revisa una vez al día y te muestra un aviso arriba cuando haya una actualización disponible.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">Colombia Top AI Studio</p>
+          <p style="margin:0; max-width:44ch;">Herramientas prácticas de inteligencia artificial y topografía integradas en Autodesk Civil 3D 2027.</p>
+        </div>
+
+        <div>
+          <p class="footer-title">Documentación legal</p>
+          <ul class="footer-links">
+            <li><a href="https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/blob/main/DESCARGO_DE_RESPONSABILIDAD.md">Descargo de responsabilidad</a></li>
+            <li><a href="https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/blob/main/TERMINOS_DE_USO_LICENCIA.txt">Términos de uso y licencia</a></li>
+            <li><a href="https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/blob/main/THIRD_PARTY_NOTICES.txt">Avisos de terceros</a></li>
+            <li><a href="https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases">Historial de versiones (Releases)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-title">Canales oficiales</p>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/573023853642">WhatsApp Soporte y Licencias</a></li>
+            <li><a href="https://chat.whatsapp.com/LUhrPP9tppP8KdcXbKRoZA">Comunidad de WhatsApp</a></li>
+            <li><a href="https://www.youtube.com/@ColombiaTopIA">YouTube @ColombiaTopIA</a></li>
+            <li><a href="https://www.tiktok.com/@colombiatopia">TikTok @colombiatopia</a></li>
+            <li><a href="https://www.instagram.com/colombiatop.ia/">Instagram @colombiatop.ia</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61598181631019">Facebook Colombia Top</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p><strong>Aviso legal:</strong> Colombia Top es una iniciativa independiente y no está afiliado, patrocinado ni respaldado por Autodesk, Inc. ni por los proveedores de inteligencia artificial mencionados. Los resultados asistidos por IA deben ser verificados siempre por el profesional responsable antes de entregar planos o ejecutar obra.</p>
+        <p>© 2026 Colombia Top. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    const REPO = 'ColombiaTop-IA/ColombiaTop-AI-Studio';
+    const FALLBACK_URL = `https://github.com/${REPO}/releases/latest`;
+
+    async function hydrateLatestRelease() {
+      const versionEl = document.getElementById('release-version');
+      const sizeEl = document.getElementById('release-size');
+      const dateEl = document.getElementById('release-date');
+      const notesEl = document.getElementById('release-notes');
+      const heroBtn = document.getElementById('btn-download-hero');
+      const navBtn = document.getElementById('btn-download-nav');
+
+      try {
+        const res = await fetch(`https://api.github.com/repos/${REPO}/releases/latest`, {
+          headers: { Accept: 'application/vnd.github+json' }
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+
+        const tag = typeof data.tag_name === 'string' ? data.tag_name : '';
+        const assets = Array.isArray(data.assets) ? data.assets : [];
+        const zipAsset = assets.find((a) => typeof a?.name === 'string' && a.name.toLowerCase().endsWith('.zip'));
+        const downloadUrl = zipAsset?.browser_download_url || data.html_url || FALLBACK_URL;
+
+        if (tag && versionEl) versionEl.textContent = tag;
+        if (zipAsset?.size && sizeEl) {
+          const mb = (zipAsset.size / (1024 * 1024)).toFixed(2);
+          sizeEl.textContent = `· ${mb} MB`;
+        }
+        if (heroBtn) {
+          heroBtn.href = downloadUrl;
+          heroBtn.textContent = tag
+            ? `Descargar ${tag} (Gratis 7 días)`
+            : 'Descargar última versión (Gratis 7 días)';
+        }
+        if (navBtn) {
+          navBtn.href = downloadUrl;
+        }
+        if (data.published_at && dateEl) {
+          const formatted = new Intl.DateTimeFormat('es-CO', {
+            year: 'numeric',
+            month: 'short',
+            day: 'numeric'
+          }).format(new Date(data.published_at));
+          dateEl.textContent = ` Publicada el ${formatted}.`;
+        }
+        if (typeof data.name === 'string' && data.name.trim() && notesEl) {
+          notesEl.textContent = ` ${data.name.trim()}.`;
+        }
+      } catch {
+        if (heroBtn) heroBtn.href = heroBtn.href || FALLBACK_URL;
+        if (navBtn) navBtn.href = navBtn.href || FALLBACK_URL;
+      }
+    }
+
+    function setupVideoFacade() {
+      const container = document.getElementById('video-container');
+      const tabs = Array.from(document.querySelectorAll('.demo-tab'));
+      const caption = document.getElementById('video-caption');
+      const durations = {
+        JfX1Q3uIatI: '4:05',
+        'S4xoB-HX4RI': '1:54',
+        '4Bvt3YGFRTs': '2:28'
+      };
+      if (!container || tabs.length === 0) return;
+
+      let currentId = 'JfX1Q3uIatI';
+      let currentTitle = 'Del Excel al plano completo en Civil 3D';
+
+      function renderPoster() {
+        container.textContent = '';
+
+        const img = document.createElement('img');
+        img.id = 'video-poster';
+        img.src = `https://i.ytimg.com/vi/${encodeURIComponent(currentId)}/hqdefault.jpg`;
+        img.alt = `Vista previa: ${currentTitle}`;
+        img.width = 1280;
+        img.height = 720;
+        img.loading = 'lazy';
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'video-play-btn';
+        btn.id = 'video-play-btn';
+        btn.setAttribute('aria-label', `Reproducir demo: ${currentTitle}`);
+
+        const iconWrap = document.createElement('span');
+        iconWrap.className = 'video-play-icon';
+        iconWrap.setAttribute('aria-hidden', 'true');
+        iconWrap.innerHTML = '<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><polygon points="9,6 19,12 9,18"/></svg>';
+
+        const label = document.createElement('span');
+        label.className = 'video-play-label';
+        const dur = durations[currentId] ? ` (${durations[currentId]})` : '';
+        label.textContent = `Reproducir video${dur}`;
+
+        btn.append(iconWrap, label);
+        btn.addEventListener('click', loadIframe);
+        container.append(img, btn);
+
+        if (caption) {
+          caption.textContent = `${currentTitle} — reproducción bajo demanda sin afectar la velocidad de carga.`;
+        }
+      }
+
+      function loadIframe() {
+        container.textContent = '';
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(currentId)}?autoplay=1&rel=0`;
+        iframe.title = currentTitle;
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        container.append(iframe);
+      }
+
+      for (const tab of tabs) {
+        tab.addEventListener('click', () => {
+          const id = tab.getAttribute('data-video-id');
+          const title = tab.getAttribute('data-video-title');
+          if (!id || !title) return;
+          currentId = id;
+          currentTitle = title;
+          for (const other of tabs) {
+            other.setAttribute('aria-pressed', other === tab ? 'true' : 'false');
+          }
+          renderPoster();
+        });
+      }
+
+      const initialPlay = document.getElementById('video-play-btn');
+      if (initialPlay) {
+        initialPlay.addEventListener('click', loadIframe);
+      }
+    }
+
+    setupVideoFacade();
+    hydrateLatestRelease();
+  </script>
+</body>
+</html>
