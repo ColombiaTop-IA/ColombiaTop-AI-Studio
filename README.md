@@ -4,21 +4,28 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 
 > **Página oficial de descarga (recomendada):** [**colombiatop-ia.github.io/ColombiaTop-AI-Studio**](https://colombiatop-ia.github.io/ColombiaTop-AI-Studio/)
 
-> **Versión actual:** **`v2.1.3`** *(Actualizada: **respuestas en ~2 segundos** con **`Gemini 3.5 Flash-Lite`** recomendado, **creación directa de capas**, **abscisas/estacas configurables (`10 m / 5 m`)** en alineamientos, **dictado por voz sin cortes (`🎙️ Alt+V`)**, **failover automático `25 s` / `503`**, **radiografía viva del plano**, **Puente QGIS Desktop (`.qgs`)**, **ArcGIS Online / REST**, **capas WMS/XYZ**, **importación `.geojson`/`.kml`/`.kmz`**, **dibujo Satélite → Civil 3D**, aviso automático de actualizaciones, 4 pestañas integradas, panel **`📊 Ver uso`** y desinstalación sin residuos)*  
+> **Versión actual:** **`v2.1.4`** *(Actualizada: **subdivisión y renumeración predial 100 % nativa** con parcelas y etiquetas dinámicas, **respuestas en ~2 segundos** con **`Gemini 3.5 Flash-Lite`** recomendado, **creación directa de capas**, **abscisas/estacas configurables (`10 m / 5 m`)** en alineamientos, **dictado por voz sin cortes (`🎙️ Alt+V`)**, **failover automático `25 s` / `503`**, **radiografía viva del plano**, **Puente QGIS Desktop (`.qgs`)**, **ArcGIS Online / REST**, **capas WMS/XYZ**, **importación `.geojson`/`.kml`/`.kmz`**, **dibujo Satélite → Civil 3D**, aviso automático de actualizaciones, 4 pestañas integradas, panel **`📊 Ver uso`** y desinstalación sin residuos)*  
 > **Licencia:** Software comercial propietario protegido (no es MIT ni código abierto). Consulta [`TERMINOS_DE_USO_LICENCIA.txt`](TERMINOS_DE_USO_LICENCIA.txt), [`DESCARGO_DE_RESPONSABILIDAD.md`](DESCARGO_DE_RESPONSABILIDAD.md) y [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt).
 
 ---
 
-## Descarga oficial (`v2.1.3`)
+## Descarga oficial (`v2.1.4`)
 
-- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.1.3.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.1.3.zip) (`38.51 MB`)
+- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.1.4.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.1.4.zip) (`38.54 MB`)
 - **Página de versiones (Releases):** [Ver última versión publicada](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest)
 - **Verificación de integridad (`SHA-256`):**
   ```text
-  9D000E9B433EC5C952C184CDAEA5D4E8A0508D02501F3A625175DC9E991C7A55
+  CA8D0C96F2309BD9956412DA291520F5AA553854A4789C171A3035E9A442521B
   ```
 
 ---
+
+## Novedades en `v2.1.4` — Subdivisión y renumeración predial nativa
+
+- **📐 Subdivisión predial 100 % nativa y dinámica:** divide parcelas existentes o polilíneas cerradas (incluyendo formas cóncavas en L/U y linderos curvos) en objetos nativos de Civil 3D (`Site`, `Parcel`, `ParcelSegment` y etiquetas dinámicas de área y linderos; **0 textos planos**).
+- **🎯 Tres modos de corte exactos:** paralelo (*Slide Line*), por pivote (*Swing Line*) y por frentera (*Frontage*), por número de partes iguales, áreas exactas en m² (con remanente automático) o porcentajes, con modo simulación (`dryRun`).
+- **🔢 Renumeración por trayectoria:** renumera lotes siguiendo una polilínea o alineamiento guía en dos pasadas sin colisiones (sentido directo o inverso).
+- **🗺️ Precisión verificada en coordenadas reales (CTM12):** resolución de topología en dos transacciones para aplicar nombres, prefijos y etiquetas de área correctamente aunque el predio esté a millones de metros del origen.
 
 ## Novedades en `v2.1.3` — Respuestas en ~2 segundos y control total de capas/abscisado
 
@@ -57,7 +64,7 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 
 ## Instalación y activación en 4 pasos
 
-1. **Instalar:** Cierra Autodesk Civil 3D 2027, descomprime **todo** el contenido de `ColombiaTop_AI_Studio_v2.1.3.zip` en una carpeta y ejecuta **`instalar.bat`**.
+1. **Instalar:** Cierra Autodesk Civil 3D 2027, descomprime **todo** el contenido de `ColombiaTop_AI_Studio_v2.1.4.zip` en una carpeta y ejecuta **`instalar.bat`**.
 2. **Obtener tu código de equipo (`HWID`):** Abre Civil 3D 2027, escribe **`C3DAICHAT`** para abrir el panel **Colombia Top AI Studio**, haz clic en **`🔑 Licencia`** y pulsa **`Copiar HWID`** *(alternativa en línea de comandos: `C3DLICENSE`)*.
 3. **Pedir prueba gratis de 7 días o activar un plan:** Envía tu `HWID` por WhatsApp Business para recibir tu llave firmada **`C3DL1...`**:  
    👉 [**Solicitar prueba gratis de 7 días por WhatsApp**](https://wa.me/573023853642?text=Hola%20Colombia%20Top,%20acepto%20los%20terminos%20y%20el%20descargo%20de%20responsabilidad%20y%20quiero%20activar%20mi%20prueba%20gratis%20de%207%20dias%20en%20Colombia%20Top%20AI%20Studio)
