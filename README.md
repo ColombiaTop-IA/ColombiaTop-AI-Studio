@@ -4,21 +4,28 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 
 > **Página oficial de descarga (recomendada):** [**colombiatop-ia.github.io/ColombiaTop-AI-Studio**](https://colombiatop-ia.github.io/ColombiaTop-AI-Studio/)
 
-> **Versión actual:** **`v2.1.6`** *(Actualizada: **Site independiente `PREDIO_MAYOR` + `SUBLOTES` con los 4 lados de cada lote 100 % acotados** y opción de 1 Site por lote, **subdivisión predial nativa exacta en frentes curvos y arcos circulares**, **renumeración por trayectoria**, **respuestas en ~2 segundos** con **`Gemini 3.5 Flash-Lite`** recomendado, **creación directa de capas**, **abscisas/estacas configurables (`10 m / 5 m`)** en alineamientos, **dictado por voz sin cortes (`🎙️ Alt+V`)**, **failover automático `25 s` / `503`**, **radiografía viva del plano**, **Puente QGIS Desktop (`.qgs`)**, **ArcGIS Online / REST**, **capas WMS/XYZ**, **importación `.geojson`/`.kml`/`.kmz`**, **dibujo Satélite → Civil 3D**, aviso automático de actualizaciones, 4 pestañas integradas, panel **`📊 Ver uso`** y desinstalación sin residuos)*  
+> **Versión actual:** **`v2.1.7`** *(Actualizada: **Juego automático de planos catastrales en Espacio Papel + PDF multipágina** con **grilla de coordenadas, flecha de norte y barra de escala 100 % nativas**, **resaltado `ANSI31`**, **aislamiento de colindantes inmediatos**, **logo personalizable en rótulo** y **paneles informativos adaptativos**, **Site independiente `PREDIO_MAYOR` + `SUBLOTES` con los 4 lados de cada lote 100 % acotados** y opción de 1 Site por lote, **subdivisión predial nativa exacta en frentes curvos y arcos circulares**, **renumeración por trayectoria**, **respuestas en ~2 segundos** con **`Gemini 3.5 Flash-Lite`** recomendado, **creación directa de capas**, **abscisas/estacas configurables (`10 m / 5 m`)** en alineamientos, **dictado por voz sin cortes (`🎙️ Alt+V`)**, **failover automático `25 s` / `503`**, **radiografía viva del plano**, **Puente QGIS Desktop (`.qgs`)**, **ArcGIS Online / REST**, **capas WMS/XYZ**, **importación `.geojson`/`.kml`/`.kmz`**, **dibujo Satélite → Civil 3D**, aviso automático de actualizaciones, 4 pestañas integradas, panel **`📊 Ver uso`** y desinstalación sin residuos)*  
 > **Licencia:** Software comercial propietario protegido (no es MIT ni código abierto). Consulta [`TERMINOS_DE_USO_LICENCIA.txt`](TERMINOS_DE_USO_LICENCIA.txt), [`DESCARGO_DE_RESPONSABILIDAD.md`](DESCARGO_DE_RESPONSABILIDAD.md) y [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt).
 
 ---
 
-## Descarga oficial (`v2.1.6`)
+## Descarga oficial (`v2.1.7`)
 
-- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.1.6.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.1.6.zip) (`38.55 MB`)
+- **Descarga directa (1 clic):** [**`ColombiaTop_AI_Studio_v2.1.7.zip`**](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest/download/ColombiaTop_AI_Studio_v2.1.7.zip) (`38.61 MB`)
 - **Página de versiones (Releases):** [Ver última versión publicada](https://github.com/ColombiaTop-IA/ColombiaTop-AI-Studio/releases/latest)
 - **Verificación de integridad (`SHA-256`):**
   ```text
-  647F79D55DE1660AD4D4D6CDD1BB392423D1EE9DFA3E8BE18D0FA8A159C3D8E2
+  9BABD2388078E6ED57CDC0394EEC8B402A0D48FC647D6AE3C903F789C3F269EA
   ```
 
 ---
+
+## Novedades en `v2.1.7` — Juego automático de planos catastrales en Espacio Papel y PDF multipágina
+
+- **🗂️ DWG maestro + PDF multipágina en 1 paso:** genera automáticamente todas las presentaciones en Espacio Papel (`01_PREDIO_MAYOR`, `02_SUBDIVISION` y `03_LOTE_1..N`) en formatos ISO `A4` a `A0` (horizontal o vertical) junto con el PDF multipágina validado.
+- **🧭 Grilla, norte y barra de escala 100 % nativas:** inserta el sistema de referencia proyectado (o geográficas), flecha de norte y barra de escala dinámicas vinculadas directamente a cada Viewport con escalamiento automático según la escala de la lámina (`1:250`, `1:500`, etc.).
+- **🎯 Resaltado, colindantes inmediatos y localización:** sombreado `ANSI31` suave en el lote protagonista, visibilidad aislada únicamente de sus colindantes inmediatos (`COLINDANTE: LOTE X`) y mini-viewport de localización en el predio mayor.
+- **🏷️ Logo personalizable y paneles informativos adaptativos:** permite insertar el logo de tu empresa o cliente en el rótulo (`logoImagePath`) y añade dinámicamente **Resumen de Linderos / Subdivisión**, **Convenciones** y **Notas Técnicas** (`technicalNotes`) según el espacio libre real bajo cada tabla `ACAD_TABLE` sin solapes.
 
 ## Novedades en `v2.1.6` — Predio mayor independiente y 100 % de linderos acotados
 
@@ -76,7 +83,7 @@ Suite profesional de **Colombia Top** con inteligencia artificial integrada dire
 
 ## Instalación y activación en 4 pasos
 
-1. **Instalar:** Cierra Autodesk Civil 3D 2027, descomprime **todo** el contenido de `ColombiaTop_AI_Studio_v2.1.6.zip` en una carpeta y ejecuta **`instalar.bat`**.
+1. **Instalar:** Cierra Autodesk Civil 3D 2027, descomprime **todo** el contenido de `ColombiaTop_AI_Studio_v2.1.7.zip` en una carpeta y ejecuta **`instalar.bat`**.
 2. **Obtener tu código de equipo (`HWID`):** Abre Civil 3D 2027, escribe **`C3DAICHAT`** para abrir el panel **Colombia Top AI Studio**, haz clic en **`🔑 Licencia`** y pulsa **`Copiar HWID`** *(alternativa en línea de comandos: `C3DLICENSE`)*.
 3. **Pedir prueba gratis de 7 días o activar un plan:** Envía tu `HWID` por WhatsApp Business para recibir tu llave firmada **`C3DL1...`**:  
    👉 [**Solicitar prueba gratis de 7 días por WhatsApp**](https://wa.me/573023853642?text=Hola%20Colombia%20Top,%20acepto%20los%20terminos%20y%20el%20descargo%20de%20responsabilidad%20y%20quiero%20activar%20mi%20prueba%20gratis%20de%207%20dias%20en%20Colombia%20Top%20AI%20Studio)
